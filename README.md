@@ -12,6 +12,10 @@
 
 A TypeScript-based REST API for project and task management with MCP (Model Context Protocol) integration.
 
+<a href="https://glama.ai/mcp/servers/@jatinderbhola/mcp-taskflow-tracker-api">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jatinderbhola/mcp-taskflow-tracker-api/badge" alt="Project Tracker Server MCP server" />
+</a>
+
 ## 👨‍💻 Author
 
 **Jatinder (Jay) Bhola** - Engineering Leader & Tech Lead
@@ -231,4 +235,4 @@ Once the server is running, visit `/api/docs` for the Swagger documentation with
 
 **Code has been produced with the help of Claude IDE**
 
-ISC 
+ISC
